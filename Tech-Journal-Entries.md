@@ -25,22 +25,29 @@ The Risk Management Framework is a plan of action that involves policy and techn
 * Seven Steps
 
 Step 1 - Prepare
+
 The first step in the RMF is prepare. This step is essentially just getting the organization ready to adopt a formal risk management framework in place. This step would cover identifying what would take place when the RMF is put into action. As well as identify organizational risks or even determining key risk management roles.
 
 Step 2 - Categorize
+
 The step is categorize which involves assessing the risks that may have been identified during the first step. This may cover the assessment of the impacts that these risks could have and including the prioritization of risks that need to be addressed. 
 
 Step 3 - Select
+
 This step involves choosing the controls to be used when protecting systems. These controls typically are used to reduce and midigate risks throughout the organization. This step would cover a couple of things that may include selecting monitoring systems or even adopting policies that will help to reduce risk.
 
 Step 4 - Implement
+
 This step would be to employ the controls that you have decided you want to use in the previous step. This might cover installing and configuring the monitoring system that you will be using to monitor your network, or even beginning to enforce the policies you have adapted. 
 
 Step 5 - Assess
+
 After you have implemented your controls, you want to take a step back and think if the controls you just employed are doing what they are intended to do. As well as if they have been implemented in the proper way. This would cover making sure your controls are doing their job and also making sure they haven't introduced new risks to the organization.
 
 Step 6 - Authorize
+
 This stage of the process is more oriented around the approval of the controls you have implemented. This may cover the senior members of the organization giving their approval of what you have done to help the organization reduce and midigate risks. 
 
 Step 7 - Monitor
+
 The last step is just for organizations to have some situational awareness on an ongoing basis. This may cover organizations continually assessing their risk management strategies to ensure they continue to work as intended. 
