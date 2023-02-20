@@ -20,6 +20,7 @@ Types of Bias
 
 Risk Management Framework
 * Summary 
+
 The Risk Management Framework is a plan of action that involves policy and technology. There are various steps within this that help to provide an adaptable and malleable approach to manage different levels of risks within an environment. The seven steps of this in order include; prepare, categorize, select, implement, assess, authorize, monitor. 
 
 * Seven Steps
